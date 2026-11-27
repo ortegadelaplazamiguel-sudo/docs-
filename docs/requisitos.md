@@ -12,38 +12,20 @@ docs/requisitos.md
 | **Director/a** | Director/a del centro. | Consultar incidencias con libros para identificar al alumno. |
 
 ## 2. Requisitos funcionales
-RF-01
-consultar el catálogo de portátiles y libros con su disponibilidad
-Alumno/a
-M
-RF-02
-reservar un artículo para una fecha y una franja horaria
-Alumno/a
-M
-RF-03
-marcar un préstamo como devuelto
-Bibliotecario/a
-M
-RF-04
- revisar la fecha de devolución de un libro
- Bibliotecario/a
- M
-RF-05
- actualizar y consultar datos del carnet del alumno
- Alumno/a
- M
-RF-06
- poner incidencias a alumnos
- Bibliotecario/a
- M
-RF-07
- consultar horario de apertura de la biblioteca
- Alumno/a
- M
-RF-08
- consultar que profe es el encargado de la biblioteca cada diá
- Profesor/a
- M
+
+| ID | Descripción | Rol | Prioridad |
+| :--- | :--- | :--- | :---: |
+| **RF-01** | Consultar el catálogo de portátiles y libros con su disponibilidad. | Alumno/a | M |
+| **RF-02** | Reservar un artículo para una fecha y una franja horaria. | Alumno/a | M |
+| **RF-03** | Marcar un préstamo como devuelto. | Bibliotecario/a | M |
+| **RF-04** | Revisar la fecha de devolución de un libro. | Bibliotecario/a | M |
+| **RF-05** | Actualizar y consultar datos del carné del alumno. | Alumno/a | M |
+| **RF-06** | Poner incidencias a alumnos. | Bibliotecario/a | M |
+| **RF-07** | Consultar horario de apertura de la biblioteca. | Alumno/a | M |
+| **RF-08** | Consultar qué profe es el encargado de la biblioteca cada día. | Profesor/a | M |
+
+
+
 
 
 ## 3. Requisitos no funcionales
