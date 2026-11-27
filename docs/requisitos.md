@@ -42,6 +42,32 @@ RF-08
 
 
 ## 3. Requisitos no funcionales
+RNF-01
+Usabilidad
+Una reserva se completa en 3 clics o menos
+Prueba con un compañero, contando clics
+RNF-02
+Responsive
+Se ve y se usa bien en un móvil de 360 px de ancho
+Modo dispositivo de las DevTools
+RNF-03
+ Rendimiento
+ La web se ve fluida y sin tiempos de carga largos
+ Usando  la web
+RNF-04
+ Funcionalidad
+ Los datos se registran correctamente y no se pierden
+ Comprobando que los datos se han guardado
+RNF-05
+ Accesibilidad
+ Fácil de acceder en cualquier dispositivo
+ Entrando en la web desde distintos dispositivos
+RNF-06
+ Rapidez
+ Recuerda tus datos e inicia sesión automáticamente
+ Midiendo el tiempo que se tarda en entrar
+
+
  
 En la terminal de VS Code:
 git add docs/requisitos.md
