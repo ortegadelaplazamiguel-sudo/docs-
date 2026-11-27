@@ -3,11 +3,13 @@ docs/requisitos.md
  
 ## 1. Roles
 
-Rol	¿Quién es en la vida real?	¿Qué necesita conseguir?
-Alumno/a	Estudiante del IES con carné de biblioteca.	Reservar un portátil o un libro para un día concreto.
-Bibliotecario/a	Profesor/a de guardia en la biblioteca.	Ver las reservas del día y marcar las devoluciones.
-Profesor/a	Docente de una materia.	Ver libros disponibles para utilizar en sus clases.
-Director/a	Director/a del centro.	Consultar incidencias con libros para identificar al alumno.
+
+| Rol | ¿Quién es en la vida real? | ¿Qué necesita conseguir? |
+| :--- | :--- | :--- |
+| **Alumno/a** | Estudiante del IES con carné de biblioteca. | Reservar un portátil o un libro para un día concreto. |
+| **Bibliotecario/a** | Profesor/a de guardia en la biblioteca. | Ver las reservas del día y marcar las devoluciones. |
+| **Profesor/a** | Docente de una materia. | Ver libros disponibles para utilizar en sus clases. |
+| **Director/a** | Director/a del centro. | Consultar incidencias con libros para identificar al alumno. |
 
 ## 2. Requisitos funcionales
 RF-01
